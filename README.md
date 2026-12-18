@@ -35,7 +35,7 @@ job-posting-validator/
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/poojita4114/job-posting-validator
 cd job-posting-validator
 ```
 
